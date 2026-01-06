@@ -55,4 +55,23 @@ The parameter structure enables easy evaluation of Lean improvements such as:
 - Reliability improvements at critical stations
 Only parameter values need to be changed to compare scenarios.
 
+## Future Improvements
+
+Possible extensions to further increase realism and analytical depth:
+
+- **Parallel Machines / Workstations**  
+  Extend the model to allow multiple machines per station to analyze capacity pooling and resource flexibility.
+- **Shift Models and Workforce Constraints**  
+  Introduce shift calendars, operator availability, and skill-based assignment to study labor-driven bottlenecks.
+- **Product Mix and Routing Variants**  
+  Simulate multiple product types with different processing times and routes to analyze complexity and mix effects.
+- **Advanced Bottleneck Detection**  
+  Implement moving-window bottleneck analysis and dynamic constraint shifting over time.
+- **Cost-Based KPIs**  
+  Integrate cost models (inventory cost, downtime cost, overtime) to support economic decision-making.
+- **Visualization Dashboard**  
+  Develop a simple dashboard (e.g. with App Designer) for interactive scenario comparison and KPI visualization.
+
+
+
 
